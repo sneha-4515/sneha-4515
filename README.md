@@ -1,6 +1,6 @@
 # Hi, I'm Sneha Jain 👋
 
-## 🚀 Applied AI Engineer | Generative AI | Machine Learning
+## 🚀 AI Engineer | LLM Applications & RAG Systems | 3+ Years in Data Science
 
 💻 Applied AI Engineer Certified by IIT Roorkee
 
