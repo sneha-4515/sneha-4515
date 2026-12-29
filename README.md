@@ -1,4 +1,4 @@
-# Hi, I'm Sneha Jain 👋
+# Hi, I'm Sneha 👋
 
 ## 🚀 AI Engineer | LLM Applications & RAG Systems | 3+ Years in Data Science
 
