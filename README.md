@@ -106,6 +106,12 @@ Turns plain-English requests into tested Python or SQL code. Separate agents pla
 
 `Python` `OpenAI` `Gemini` `Gradio` `pytest`
 
+#### 🔎 [DocSense: PDF Answers with Checked Citations](https://github.com/sneha-4515/docsense)
+
+Asks questions across many PDFs and links each answer to its page. Removes made-up sources and flags numbers that aren't in the cited text. Also compares documents, extracts tables and checks claims.
+
+`FastAPI` `ChromaDB` `OpenAI` `React` `Docker`
+
 #### 📄 [DocMIND AI: PDF Chatbot](https://github.com/sneha-4515/Pdf_reader)
 
 Upload a PDF and ask questions about it. Finds the relevant passages with vector search and remembers the conversation for follow-up questions.
