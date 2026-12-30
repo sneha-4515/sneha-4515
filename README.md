@@ -136,6 +136,7 @@ Answers customer questions from a company knowledge base, using embeddings and s
 |---|---|---|
 | [Sales Forecasting](https://github.com/sneha-4515/SALES_FORECASTING_PROJECT) ([live demo](https://sales-forecasting-api-izcc.onrender.com)) | Forecasts daily sales for 365 stores | 21.3% error (WAPE), against 23.9% for a simple baseline |
 | [LoanTap Credit Underwriting](https://github.com/sneha-4515/Data_science_projects/tree/main/loan_tap) | Predicts loan defaults and helps choose an approval cut-off | ROC-AUC 0.727 on 79,206 unseen loans |
+| [Used Car Price Prediction](https://github.com/sneha-4515/Car_price_prediction) | Streamlit app that estimates a used car's price with a likely range | R² 0.93 and ₹0.91 lakh average error on 3,934 unseen listings |
 | [IoT Predictive Maintenance](https://github.com/sneha-4515/IoT-Predictive-Maintenance-Engine) | Predicts machine failures 24 hours ahead. Started as a team project, later reworked by me | ROC-AUC 0.97 on later, unseen months (simulated data) |
 | [Zee Movie Recommender](https://github.com/sneha-4515/Data_science_projects/tree/main/zee_recommender) | Recommends movies from 1 million ratings | RMSE 0.887, against 0.913 for a simple baseline |
 | [Ola Driver Attrition](https://github.com/sneha-4515/Data_science_projects/tree/main/OLA_CASE_STUDY) | Predicts which drivers are likely to leave | Finds 86% of leavers, with 80% precision |
