@@ -4,9 +4,13 @@
 
 💻 Applied AI Engineer Certified by IIT Roorkee
 
-I am an MCA graduate passionate about building AI-powered applications using Large Language Models (LLMs), Machine Learning, and Intelligent Automation.
+I'm a data scientist with over three years of experience, now focused on building AI applications with Large Language Models. In my data science work, I've taken projects from raw data to working models: cleaning and exploring data, building and testing machine learning models, and explaining the results to business teams.
 
-My focus is on developing end-to-end AI solutions that combine Generative AI, Agentic Workflows, Retrieval-Augmented Generation (RAG), and modern ML techniques to solve real-world business problems.
+Today I build RAG chatbots, multi-agent systems and AI-powered APIs. One of them, [NL2Code](https://github.com/sneha-4515/nl2code), turns plain-English requests into tested Python and SQL code, and won first place at a hackathon.
+
+I care about honest evaluation: testing models on data they haven't seen, comparing them with simple baselines, and being open about their limits.
+
+I'm based in Delhi, open to relocating to Bangalore, and available from January 2027.
 
 ---
 
@@ -133,6 +137,20 @@ Built an AI-powered support assistant capable of tool usage, workflow automation
 * Function Calling
 * Workflow Automation
 * OpenAI API
+
+---
+
+### 🏭 [IoT Predictive Maintenance](https://github.com/sneha-4515/IoT-Predictive-Maintenance-Engine)
+
+Predicts machine failures 24 hours ahead from 876,100 hourly sensor readings (simulated data). The tuned XGBoost model reached 0.97 ROC-AUC on later, unseen months. Started as a team project, which I later reworked with a corrected target, time-based testing and a Flask API.
+
+**Skills:**
+
+* XGBoost
+* Time-Series Feature Engineering
+* Hyperparameter Tuning
+* SHAP Explainability
+* Flask API
 
 ---
 
