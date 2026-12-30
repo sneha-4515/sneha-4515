@@ -98,85 +98,43 @@ I'm based in Delhi, open to relocating to Bangalore, and available from January 
 
 ## 🚀 Featured Projects
 
-### 🌦️ AI Weather Assistant
+### AI and LLM projects
 
-Built an intelligent weather assistant using OpenAI API and Weather APIs that provides real-time weather insights through natural language interaction.
+#### 🏆 [NL2Code: Multi-Agent Code Generator](https://github.com/sneha-4515/nl2code)
 
-**Tech Stack:**
+Turns plain-English requests into tested Python or SQL code. Separate agents plan, write, test and fix the code, with up to three test runs. **Won first place at a hackathon.**
 
-* OpenAI API
-* Python
-* REST APIs
-* Prompt Engineering
-* API Integration
+`Python` `OpenAI` `Gemini` `Gradio` `pytest`
 
----
+#### 📄 [DocMIND AI: PDF Chatbot](https://github.com/sneha-4515/Pdf_reader)
 
-### 📚 Retrieval-Augmented Generation (RAG) Assistant
+Upload a PDF and ask questions about it. Finds the relevant passages with vector search and remembers the conversation for follow-up questions.
 
-Developed a knowledge retrieval system that combines vector search and LLM reasoning to answer user queries from custom documents.
+`LangChain` `FAISS` `OpenAI` `Streamlit`
 
-**Tech Stack:**
+#### 🩺 [Medi-Prxn Care: Voice-First Health Assistant](https://github.com/sneha-4515/medi-prxn-care-voice)
 
-* LangChain
-* OpenAI API
-* Vector Database
-* RAG
-* Semantic Search
+Health triage by voice in Hindi, Hinglish and English, with appointment booking. Fixed safety rules catch emergencies before any AI call. Hackathon demo using sample data.
 
----
+`Gemini` `Docker` `PayPal Sandbox`
 
-### 🤖 AI Support Agent
+#### 🤖 [AI Customer Support Bot](https://github.com/sneha-4515/AI_Support_Bot)
 
-Built an AI-powered support assistant capable of tool usage, workflow automation, and intelligent response generation.
+Answers customer questions from a company knowledge base, using embeddings and similarity search behind a simple API and chat page.
 
-**Tech Stack:**
+`FastAPI` `OpenAI` `RAG`
 
-* LangChain
-* Agentic AI
-* Function Calling
-* Workflow Automation
-* OpenAI API
+### Machine learning projects
 
----
+| Project | What it does | Result |
+|---|---|---|
+| [Sales Forecasting](https://github.com/sneha-4515/SALES_FORECASTING_PROJECT) ([live demo](https://sales-forecasting-api-izcc.onrender.com)) | Forecasts daily sales for 365 stores | 21.3% error (WAPE), against 23.9% for a simple baseline |
+| [LoanTap Credit Underwriting](https://github.com/sneha-4515/Data_science_projects/tree/main/loan_tap) | Predicts loan defaults and helps choose an approval cut-off | ROC-AUC 0.727 on 79,206 unseen loans |
+| [IoT Predictive Maintenance](https://github.com/sneha-4515/IoT-Predictive-Maintenance-Engine) | Predicts machine failures 24 hours ahead. Started as a team project, later reworked by me | ROC-AUC 0.97 on later, unseen months (simulated data) |
+| [Zee Movie Recommender](https://github.com/sneha-4515/Data_science_projects/tree/main/zee_recommender) | Recommends movies from 1 million ratings | RMSE 0.887, against 0.913 for a simple baseline |
+| [Ola Driver Attrition](https://github.com/sneha-4515/Data_science_projects/tree/main/OLA_CASE_STUDY) | Predicts which drivers are likely to leave | Finds 86% of leavers, with 80% precision |
 
-### 🏭 [IoT Predictive Maintenance](https://github.com/sneha-4515/IoT-Predictive-Maintenance-Engine)
-
-Predicts machine failures 24 hours ahead from 876,100 hourly sensor readings (simulated data). The tuned XGBoost model reached 0.97 ROC-AUC on later, unseen months. Started as a team project, which I later reworked with a corrected target, time-based testing and a Flask API.
-
-**Skills:**
-
-* XGBoost
-* Time-Series Feature Engineering
-* Hyperparameter Tuning
-* SHAP Explainability
-* Flask API
-
----
-
-### 💳 Credit Risk Prediction
-
-Machine Learning model for predicting loan default probability using demographic and financial information.
-
-**Skills:**
-
-* EDA
-* Feature Engineering
-* Classification
-* Logistic Regression
-
----
-
-### 🚖 Driver Attrition Analysis
-
-Developed predictive models to identify drivers at risk of leaving the platform and uncover key business drivers.
-
-**Skills:**
-
-* Random Forest
-* XGBoost
-* Ensemble Learning
-* Model Evaluation
+`Python` `scikit-learn` `XGBoost` `LightGBM` `SHAP` `Flask`
 
 ---
 
